@@ -1,0 +1,4 @@
+[submodule "ahmed"]
+	path = ahmed
+	url = https://github.com/Rabie332/odoo-ahmed.git
+	branch = master
